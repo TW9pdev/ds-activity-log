@@ -10,6 +10,8 @@ A play-time journal for the Nintendo DS and DSi, in the style of the 3DS Activit
 
 **Unofficial project, not affiliated with or endorsed by Nintendo.** The screens were redrawn; no Nintendo graphics, sounds or music are included.
 
+### (The version with is in release and code but shhhhh the nintendo's spys)
+
 ## How it works
 
 The DS and DSi do not record play time, so the project has two parts:
