@@ -13,7 +13,7 @@ La DS et la DSi n'enregistrent aucun temps de jeu elles-mêmes. Sans le deuxièm
 
 Il faut déjà avoir TWiLight Menu++ sur la carte SD (ou sur la carte flash).
 
-> **Vous venez de GitHub ?** Le dossier `A_COPIER_SUR_LA_SD` n'est pas dans le dépôt public. Compilez d'abord les deux morceaux ([README](README.md)), puis créez ce dossier avec `Journal_activite.nds`, et `_nds/nds-bootstrap-release.nds` pour la version modifiée.
+> **Vous venez de GitHub ?** Le dossier `A_COPIER_SUR_LA_SD` n'est pas dans le dépôt public. Téléchargez le zip de la [dernière version](https://github.com/TW9pdev/ds-activity-log/releases/latest) (sans sons) : son dossier `COPY_TO_SD` le remplace. Pour l'étape 3, renommez-le `A_COPIER_SUR_LA_SD` et placez-le dans le dossier du projet, ou comparez les fichiers vous-même.
 
 Suivez les étapes dans l'ordre :
 

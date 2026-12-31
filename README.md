@@ -41,11 +41,13 @@ TWiLight Menu++ ──► modified nds-bootstrap ──► SD card ──► Act
 
 ## Install
 
-There is no ready-made download yet: you have to build the two parts first (see below).
+You need TWiLight Menu++ on the SD card, set to start games with nds-bootstrap (release version).
+
+Download the zip from the [latest release](https://github.com/TW9pdev/ds-activity-log/releases/latest). It has no sound. This silent build has only been tried in an emulator; the version tried on a real DSi XL has the same code, plus sounds that cannot be shared.
 
 1. **Copy your whole SD card to your PC**, saves included. The stopwatch replaces the program that starts your games.
-2. Put `Journal_activite.nds` at the root of the card, and replace `_nds/nds-bootstrap-release.nds` with the modified version.
-3. Try it first with a game that does not matter: play for two minutes, save, quit, then check that the save is still there.
+2. Copy everything inside `COPY_TO_SD` to the root of the card, and accept to replace `_nds/nds-bootstrap-release.nds`.
+3. Eject the card properly, then try it first with a game that does not matter: play for two minutes, save, quit, then check that the save is still there.
 
 An update of TWiLight Menu++ may replace the modified nds-bootstrap. The app warns you when that happens. To remove the stopwatch, put the original `nds-bootstrap-release.nds` back.
 
@@ -72,7 +74,7 @@ bash outils/compiler_nds_bootstrap.sh /tmp/nds-bootstrap "$PWD"
 # copy it to the card as _nds/nds-bootstrap-release.nds
 ```
 
-**Sound:** the app builds and runs silently. `outils/convertir_sons.py` converts sounds you have the right to use; it expects the file names listed at its top.
+**Sound:** without sound files, the app builds and runs silently. `outils/convertir_sons.py` converts sounds you have the right to use; it expects the file names listed at its top.
 
 ## Tests
 
