@@ -1,0 +1,28 @@
+# Liste blanche : seul ce qui est nommé ici peut être publié.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/LICENSE
+!/GUIDE.md
+!/ESSAIS.md
+!/Verifier_la_carte.bat
+!/application/
+!/commun/
+!/docs/
+!/nds-bootstrap-journal/
+!/outils/
+# Jamais : sons et musiques de Nintendo, fichiers compilés, données d'une console
+*.adp
+*.mp3
+*.wav
+*.bin
+*.nds
+*.sav
+*.dat
+*.elf
+*.map
+*.zip
+/application/build/
+/outils/apercu/
+__pycache__/

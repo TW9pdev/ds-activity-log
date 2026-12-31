@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+*.patch -text
+*.raw binary
+*.spr binary
+*.fnt binary
+*.ttf binary
+*.png binary
+*.bmp binary
